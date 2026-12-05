@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://github.com/Kokoalaxx/lumora/releases/latest/download/Lumora.exe"><b>⬇ Télécharger Lumora pour Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://discord.gg/tGbpWgGxg">Discord</a>
+  <a href="https://discord.gg/sps65eUnQU">Discord</a>
 </p>
 
 ---
@@ -43,4 +43,4 @@ Rien à installer à côté : tout est inclus dans un seul fichier.
 
 ## Besoin d'aide ?
 
-Rejoins le **[Discord](https://discord.gg/tGbpWgGxg)**, ou ouvre le panneau **Aide (?)** dans l'application.
+Rejoins le **[Discord](https://discord.gg/sps65eUnQU)**, ou ouvre le panneau **Aide (?)** dans l'application.
